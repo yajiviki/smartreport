@@ -61,7 +61,7 @@
 	},
 	"devDependencies": {
 		"babel-plugin-react-html-attrs": "^3.0.4",
-		"react-scripts": "^3.4.1"
+		"react-scripts": "^5.0.1"
 	},
 	"scripts": {
 		"start": "react-scripts start",
